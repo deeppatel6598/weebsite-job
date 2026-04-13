@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — Aivora Jobs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body data-page="contact.html">
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <span class="hero-pill">CONTACT US</span>
+          <h1 class="hero-title">Got Questions? Let's Talk</h1>
+          <p class="hero-subtitle">Connect with the people behind Aivora Jobs to discuss your needs and discover how our services can support your goals.</p>
+          <div class="hero-actions">
+            <a href="#contact-form" class="btn btn-white btn-pulse">Connect Now →</a>
+            <a href="job-placement.html" class="btn btn-outline-white">Explore Services</a>
+          </div>
+        </div>
+        <div class="hero-visual"><div class="hero-illustration">📞</div></div>
+      </div>
+      <div class="hero-blob hero-blob--1"></div>
+      <div class="hero-blob hero-blob--2"></div>
+    </section>
+
+    <!-- CONTACT FORM + INFO -->
+    <section class="contact-section" id="contact-form">
+      <div class="container contact-grid">
+        <div class="contact-form-card" data-reveal>
+          <h2>Let's Make Something Happen</h2>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="lastName">Last Name</label>
+              <input type="text" id="lastName" placeholder="Doe">
+            </div>
+            <div class="form-group">
+              <label for="firstName">First Name</label>
+              <input type="text" id="firstName" placeholder="John">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="john.doe@email.com">
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" placeholder="+1 (555) 000-0000">
+          </div>
+          <div class="form-group">
+            <label for="message">Your Message</label>
+            <textarea id="message" placeholder="Tell us about your career goals or hiring needs..."></textarea>
+          </div>
+          <button class="btn-submit" onclick="handleSubmit()">Send Message →</button>
+          <p class="form-consent">By submitting the form, you agree to receive emails, calls, or messages from the Aivora Jobs team regarding your inquiry.</p>
+        </div>
+
+        <div class="contact-info-card" data-reveal>
+          <div class="contact-info-item">
+            <div class="contact-info-icon">📍</div>
+            <div>
+              <h4>Visit Us</h4>
+              <p>Tech Plaza, Suite 400<br>New York, NY 10001</p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-info-icon">✉️</div>
+            <div>
+              <h4>Email Us</h4>
+              <a href="mailto:service@aivorajobs.com">service@aivorajobs.com</a>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-info-icon">📞</div>
+            <div>
+              <h4>Call Us</h4>
+              <a href="tel:+12125550198">+1 (212) 555-0198</a>
+            </div>
+          </div>
+          <div style="background: var(--off-white); border-radius: var(--r-xl); padding: var(--sp-6); margin-top: var(--sp-4);">
+            <h4 style="font-size: var(--text-base); font-weight: 700; margin-bottom: var(--sp-2);">Office Hours</h4>
+            <p style="font-size: var(--text-sm); color: var(--gray-600);">Monday – Friday: 9:00 AM – 6:00 PM EST<br>Saturday: 10:00 AM – 3:00 PM EST</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PARTNER LOGOS -->
+    <div id="logos-slot"></div>
+
+    <!-- FAQ -->
+    <section class="faq-section">
+      <div class="container faq-inner">
+        <div class="faq-header" data-reveal>
+          <h2>Frequently Asked Questions</h2>
+          <p>Everything you need to know about Aivora Jobs. Can't find what you're looking for? Email us at <a href="mailto:service@aivorajobs.com" style="color:var(--blue-primary)">service@aivorajobs.com</a></p>
+        </div>
+        <div class="faq-list accordion">
+          <details class="accordion-item faq-item"><summary class="accordion-trigger">How do international students get a job in the USA?<span class="acc-plus">+</span></summary><div class="accordion-body"><p>International students can get jobs through OPT/CPT authorization. Aivora Jobs specializes in helping F-1, H-1B, H-4 EAD candidates navigate the hiring process and land full-time roles.</p></div></details>
+          <details class="accordion-item faq-item"><summary class="accordion-trigger">What is the best agency for IT and Non-IT job placement for international students?<span class="acc-plus">+</span></summary><div class="accordion-body"><p>Aivora Jobs is a trusted partner for both IT and Non-IT placement, with a proven track record of placing candidates at Fortune 500 companies and top startups across the USA.</p></div></details>
+          <details class="accordion-item faq-item"><summary class="accordion-trigger">Do you offer job placement for OPT and CPT students?<span class="acc-plus">+</span></summary><div class="accordion-body"><p>Yes. We specialize in OPT and CPT placements and have successfully placed hundreds of students at leading US companies within their authorization windows.</p></div></details>
+          <details class="accordion-item faq-item"><summary class="accordion-trigger">Can international students get H1B sponsorship jobs in the USA?<span class="acc-plus">+</span></summary><div class="accordion-body"><p>Yes. We work with employers who are open to H1B sponsorship and can connect you with opportunities that include visa sponsorship support.</p></div></details>
+          <details class="accordion-item faq-item"><summary class="accordion-trigger">Do you follow fulltime jobs or contract jobs?<span class="acc-plus">+</span></summary><div class="accordion-body"><p>We focus exclusively on full-time permanent roles. We do not place candidates in contract or temporary positions — your career deserves stability.</p></div></details>
+          <details class="accordion-item faq-item"><summary class="accordion-trigger">How much does the job placement service of Aivora Jobs cost?<span class="acc-plus">+</span></summary><div class="accordion-body"><p>Please contact us directly for pricing details. We offer flexible plans tailored to your needs and goals. Book a free consultation call to discuss options.</p></div></details>
+          <details class="accordion-item faq-item"><summary class="accordion-trigger">Why should companies use a staffing agency instead of hiring in-house?<span class="acc-plus">+</span></summary><div class="accordion-body"><p>Staffing agencies reduce time-to-hire, lower recruitment costs, and give you access to pre-screened talent pipelines — letting your HR team focus on retention and culture.</p></div></details>
+          <details class="accordion-item faq-item"><summary class="accordion-trigger">Can companies outsource talent acquisition to external partners?<span class="acc-plus">+</span></summary><div class="accordion-body"><p>Absolutely. Aivora Jobs offers full RPO (Recruitment Process Outsourcing) solutions, handling everything from job descriptions to onboarding.</p></div></details>
+          <details class="accordion-item faq-item"><summary class="accordion-trigger">Can one company handle recruitment, payroll, and compliance together?<span class="acc-plus">+</span></summary><div class="accordion-body"><p>Yes — Aivora Jobs is your end-to-end workforce partner. We cover recruitment, staffing, background checks, IT training, and payroll/tax compliance all under one roof.</p></div></details>
+          <details class="accordion-item faq-item"><summary class="accordion-trigger">Where is Aivora Jobs based?<span class="acc-plus">+</span></summary><div class="accordion-body"><p>Aivora Jobs is based in New York, NY — Tech Plaza, Suite 400, New York, NY 10001. We serve clients and candidates across the entire United States.</p></div></details>
+        </div>
+      </div>
+    </section>
+
+    <div id="cta-slot"></div>
+  </main>
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    function handleSubmit() {
+      const btn = document.querySelector('.btn-submit');
+      btn.textContent = '✓ Message Sent!';
+      btn.style.background = 'var(--green-accent)';
+      setTimeout(() => { btn.textContent = 'Send Message →'; btn.style.background = ''; }, 3000);
+    }
+  </script>
+</body>
+</html>
