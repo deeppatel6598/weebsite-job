@@ -16,7 +16,7 @@
 | Phone | +1 (212) 555-0198 |
 | Address | Tech Plaza, Suite 400, New York, NY 10001 |
 | Website | aivorajobs.com |
-| LinkedIn | included in footer |
+| LinkedIn | https://www.linkedin.com/company/ardentrecruitersllc |
 
 ---
 
@@ -275,7 +275,7 @@ aivora-jobs/
       </a>
       <p>Connecting talent with opportunity. Your career partner across the USA.</p>
       <div class="social-links">
-        <a href="#" aria-label="LinkedIn">in</a>
+        <a href="https://www.linkedin.com/company/ardentrecruitersllc" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">in</a>
       </div>
     </div>
     <div class="footer-col">
